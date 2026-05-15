@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Itzá</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- PANTALLA DE CATÁLOGO -->
+    <main id="catalog" class="screen">
+        <header>
+            <div class="brand">ITZÁ</div>
+            <p>Selecciona una categoría de software</p>
+        </header>
+
+        <section class="grid">
+            <div class="product-card" onclick="openDetail('office')">
+                <div class="img-container">
+                    <img src="https://img.icons8.com/color/144/microsoft-office-2019.png" alt="Office">
+                </div>
+                <h3>Microsoft Office</h3>
+            </div>
+
+            <div class="product-card" onclick="openDetail('windows')">
+                <div class="img-container">
+                    <img src="https://img.icons8.com/color/144/windows-11.png" alt="Windows">
+                </div>
+                <h3>Windows OS</h3>
+            </div>
+        </section>
+    </main>
+
+    <!-- PANTALLA DE DETALLE -->
+    <section id="detail-view" class="screen hidden">
+        <div class="nav-back">
+            <button class="back-btn" onclick="closeDetail()">← Volver al catálogo</button>
+        </div>
+        
+        <div class="detail-container">
+            <h1 id="det-title">Título</h1>
+            
+            <div class="detail-header">
+                <!-- Imagen centrada/izquierda -->
+                <div class="det-img-wrapper">
+                    <img id="det-img" src="" alt="Producto">
+                </div>
+
+                <!-- Caja de compra a la derecha (en PC) -->
+                <div class="det-buy-box">
+                    <div id="version-selector" class="v-tabs">
+                        <!-- Botones de versión (365, 2021, etc) se cargan aquí -->
+                    </div>
+                    <div class="price" id="det-price">$0.00</div>
+                    <a href="#" id="wa-btn" class="btn-wa">Contactar por WhatsApp</a>
+                </div>
+            </div>
+
+            <!-- Información debajo con invitación al scroll -->
+            <div class="det-info">
+                <h3>Detalles del producto</h3>
+                <p id="det-text">Información principal...</p>
+                <ul id="det-list" class="feature-list">
+                    <!-- Lista de beneficios se carga aquí -->
+                </ul>
+            </div>
+        </div>
+        
+        <div class="dev-tag-footer">Itzá © 2026 | Software Dev</div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
